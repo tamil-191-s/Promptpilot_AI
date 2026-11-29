@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f4f0ff;
+  background: #100d1d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --purple: #a78bfa;
+  --purple-bright: #b69aff;
+  --muted: #aaa2bc;
+  --panel: rgba(27, 22, 43, .78);
+  --border: rgba(177, 157, 228, .15);
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 50% -20%, #30214e 0%, #171225 38%, #100d1d 72%); }
+button, textarea, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #9b7bfa66; }
